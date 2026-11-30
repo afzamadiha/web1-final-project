@@ -8,14 +8,14 @@
 <body>
     <!--Adding header for logo and nav-->
     <!-- adding id as home so that all links are directed towards home-->
-    <header id="home">
-        <a href="index.html">
+    <header id="home" class="siteheader">
+        <a href="index.html" class="logo">
         <img src="images/logo.png" alt="three star logo">
         </a> 
         
         <!--Added Navigaation inside header-->
-        <nav>
-            <ul>
+        <nav class="navigation">
+            <ul class="navlist">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#services">Our Services</a></li>
@@ -27,14 +27,14 @@
 
 <!--SECTION INSIDE MAIN FOR HEADING with paragrapgh and clickable button-->
 <main>
-    <section>
+    <section class="main-section">
         <h1>Welcome to Three Star Media</h1>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita ullam qui tenetur in dolore reiciendis enim, minima delectus nisi recusandae corporis cumque id ad animi quod perferendis! Omnis, fuga nulla.</p>
         <a href="#contact">Connect with us</a>
     </section>
 
     <!--ABOUT US SECTION with id so that link is directed towards about us-->
-    <section id="about">
+    <section id="about" class="about-section">
         <img src="images/about-us.jpg" alt="about us">
         <h2>About Us</h2>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum voluptates suscipit impedit quos? Alias minus fugiat inventore. Rem qui ipsa quis nobis, maxime officiis esse doloremque tempore aliquid, porro saepe.</p>
@@ -42,9 +42,9 @@
     </section>
 
 <!-- our services section with id and article so that link is directed towards services-->
- <section id="services">
-        <h1>Our Services</h1>
-    <article>
+ <section id="services" class="service">
+        <h2>Our Services</h2>
+    <article class="digital-service-card">
         <img src="images/digital.jpg" alt="digital services">
         <h2>Digital Transformation</h2>
         <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente quasi officia, eveniet mollitia eligendi nemo facere odit nulla eos tempore unde accusantium magni quos neque corporis quidem esse saepe molestiae.</p>
@@ -53,7 +53,7 @@
 
 
 <!--marketing article within services section so that link is directed towards services-->
-<article>
+<article class="service">
 
 
     <img src="images/marketing.jpg" alt="laptop for marketing">
@@ -66,7 +66,7 @@
 
 
 <!--video production article within services section so that link is directed towards services-->
-<article>
+<article class="service">
     <img src="images/video.jpg" alt="youtube video">
     <h2>Video Production</h2>
     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis ducimus odio voluptatem omnis consequuntur minus eum aperiam aut veniam quas delectus voluptates doloremque nisi quidem unde nam dolor, maxime amet?</p>
@@ -76,7 +76,7 @@
 
 
 <!--web production article within services section so that link is directed towards services-->
-<article>
+<article class="service">
 
 
     <img src="images/web.jpg" alt="phone for web">
@@ -87,7 +87,7 @@
 </article>
 
 <!--print article within services section so that link is directed towards services-->
-<article>
+<article class="service">
 
 
     <img src="images/print.jpg" alt="print boxes">
@@ -98,9 +98,12 @@
 </article>
 </section>
 
+*************<!--start adding vision classes from herw-->
+
+
 
 <!--Adding section for vision-->
-<section>
+<section class="vision-section">
     <h2>Our Vision</h2>
     <img src="images/vision.jpg" alt="vision">
     <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Debitis quos tenetur at quia? Maiores, totam eos tenetur cum aperiam ducimus odit ipsam quod repellat autem repudiandae? Autem excepturi eaque deleniti?</p>
@@ -108,11 +111,11 @@
 </section>
 
 <!--Adding section of Our Team an dinside it adding an articles of Joe and Bob -->
-<section id="team">
+<section id="team" class="team-section">
 
     <h2>Our Team</h2>
 
-<article>
+<article class="team-mate">
      <img src="images/john.jpg" alt="John Doe">
     <h3>John Doe</h3>
     <h4>CEO & Co Owner</h4>
@@ -121,7 +124,7 @@
 </article>
 
 
-<article>
+<article class="team-mate">
      <img src="images/bob.jpg" alt="Bob Rite">
     <h3>Bob Rite</h3>
     <h4>CEO & Co Owner</h4>
@@ -133,24 +136,24 @@
 
 
 <!--Adding a section to add heading of contact us-->
-<section>
+<section class="contact-section">
 
-    <div>
+    <div class="contact-form">
     <h2>Contact Us</h2>
     <h3>Send us a message</h3>
     <form action="index.html" method="post"> 
     <!--Adding a div for name, email and message so that they are not beside each other-->
-        <div>
+        <div class="form-field">
         <label for="fullname">Name</label>
         <input id="fullname">
         </div>
 
-        <div>
+        <div class="form-field">
         <label for="email">Email</label>
         <input id="email">
         </div>
 
-        <div>
+        <div class="form-field">
             
             <label for="message">Your Message</label>
              <textarea id="message"></textarea>
@@ -167,7 +170,7 @@
 
 <!--Adding a table for hours of operation-->
 <h2>Hours of Operation</h2>
-<div>
+<div class="hours-table">
 <table>
     <thead>
         <tr>
@@ -190,7 +193,7 @@
 
 
 <!--Adding location-->
-<div>
+<div class="location">
     <h2>Location</h2>
     <div>
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5607.980683148775!2d-75.76275318672317!3d45.349007233806134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e0!3m2!1sen!2sca!4v1796003183218!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
