@@ -78,8 +78,9 @@ img {
 /* i am resizing logo because image was way too big*/
 
 .logo img {
-	width:auto;
-	max-width:120px;
+	width: auto;
+	max-width: 120px;
+	display: block;
 
 }
 
@@ -111,12 +112,12 @@ img {
 
 @media screen and (min-width: 760px) {
 
-
 .siteheader {
 display:flex;
 align-items: center;
-justify-content: space-between;
-gap:16px;
+justify-content: center;
+gap: 32px;
+padding: 12px 24px;
 }
 
 
