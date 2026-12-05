@@ -55,6 +55,8 @@ table {
 
 /* asked AI to add the meyerweb css reset to the top of the css file */
 
+
+
 /* setting font and colors for mobile and desktop*/
 
 body {
@@ -64,6 +66,8 @@ body {
 	background-color: #ffffff;
 }
 
+@media
+
 /* to make sure the images dont get stretch wider on mobile screens*/ 
 
 img {
@@ -72,3 +76,10 @@ img {
 	display: block;
 }
 
+/* i am resizing logo because image was way too big*/
+
+.logo img {
+	width:auto;
+	max-width:120;
+
+}
