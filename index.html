@@ -9,11 +9,13 @@
     <title>HTML Page Mockup</title>
 </head>
 
+
+
 <body>
     <!--adding header for logo and nav-->
     <!-- adding id as home so that all links are directed towards home-->
 
-    <header id="home" class="siteheader">
+    <div class="siteheader">
         <a href="index.html" class="logo">
         <img src="images/logo.png" alt="three star logo">
         </a> 
@@ -30,17 +32,33 @@
             </ul>
         </nav>
 
-        <!--need to add search bar here-->
-    </header>
+        <!-- added search bar here-->
+
+ <form action="/search" method="GET" role="search">
+  <label for="site-search">Search:</label>
+  <input 
+    type="search" 
+    id="site-search" 
+    name="q" 
+    placeholder="Search the site..." 
+    aria-label="Search through site content"/>
+  <button type="submit">Search</button>
+</form>
+</div>
+
+
 
 <!--SECTION INSIDE MAIN FOR HEADING with paragrapgh and clickable button-->
-<main>
+<header>
     <section class="main-section">
         <h1>Welcome to Three Star Media</h1>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita ullam qui tenetur in dolore reiciendis enim, minima delectus nisi recusandae corporis cumque id ad animi quod perferendis! Omnis, fuga nulla.</p>
         <a href="#contact">Connect with us</a>
     </section>
 
+</header>
+
+<main>
     <!--ABOUT US SECTION with id so that link is directed towards about us-->
     <section id="about" class="about-section">
         <img src="images/about-us.jpg" alt="about us">
