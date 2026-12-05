@@ -126,3 +126,23 @@ gap:16px;
 	padding:0;
 }
 }
+
+/* adding ,mustard or golden rod color for navigation links*/
+
+.navlist a {
+	color: goldenrod;
+	text-decoration: none;
+	padding: 6px 12px;
+	display: inline-block;
+
+}
+
+/* making home link to be colored black with mustard box around*/
+
+.navlist li:first-child a {
+	background-color:goldenrod;
+	color:black;
+	font-weight:300;
+	border-radius: 3px;
+}
+
