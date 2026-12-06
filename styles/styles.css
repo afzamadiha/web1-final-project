@@ -274,15 +274,17 @@ padding: 12px 24px;
 /* using grid layout for search*/
 
 .search-form {
-  display: grid;
-  grid-template-columns: 1fr auto; /* Input stretches, button stays compact */
+  display: flex;
+  align-items: stretch; 
   width: 100%; /* Full width on mobile */
-  margin-top: 12px;
+  box-sizing: border-box;
 }
 
 
 
 .search-input {
+  
+  flex:1;
   min-width: 0;
   padding: 0.5rem 0.75rem;
   border: 1px solid white;
