@@ -219,6 +219,30 @@ padding: 12px 24px;
 }
 
 
+/*black triangle inside button for mobile screen*/
+
+.main-section a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 16px 28px 16px;
+  padding: 14px 20px;
+  background-color: goldenrod;
+  color: black;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 2px;
+}
+
+.main-section a::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 10px solid black;
+}
+
 
 /* scaling main heading , paragrapgh and button spacing for desktop screen*/
 
@@ -235,6 +259,16 @@ padding: 12px 24px;
     padding: 0 48px 24px 48px;
   }
 
+  .main-section a {
+    margin: 0 48px 56px 48px;
+    padding: 16px 24px;
+  }
+}
+
+
+/*black triangle inside button for wide screen*/
+
+@media screen and (min-width: 760px) {
   .main-section a {
     margin: 0 48px 56px 48px;
     padding: 16px 24px;
