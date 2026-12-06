@@ -88,9 +88,13 @@ img {
 /*matching mobile logo with the goldenrod Home highlight as shown on mockup*/
 
 .logo {
-	background-color: goldenrod;
-	padding: 8px;
+	display: block;
+	background-color: #c79a2b;
+	padding: 8px 16px;
+	width: 100%;
+	box-sizing: border-box;
 }
+
 
 
 /*putting the dark background on the shared header container*/
@@ -129,9 +133,12 @@ padding: 12px 24px;
 }
 
 .logo {
-	background-color: transparent;
-	padding: 0;
+	background-color: black;
+	padding: 8px 16px;
+	width: fit-content;
+	
 }
+	
 
 .navlist {
 	flex-direction: row;
@@ -178,7 +185,7 @@ padding: 12px 24px;
   z-index: 0;
 }
 
-/* keeping text and button above the background image */
+/* used AI here for keeping text and button above the background image */
 
 .main-section > *:not(img) {
   position: relative;
@@ -234,6 +241,8 @@ padding: 12px 24px;
   border-radius: 2px;
 }
 
+/* used AI here */
+
 .main-section a::after {
   content: "";
   width: 0;
@@ -242,6 +251,98 @@ padding: 12px 24px;
   border-bottom: 6px solid transparent;
   border-left: 10px solid black;
 }
+
+
+/* style the search form inside the header on mobile */
+.siteheader form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.siteheader label {
+  color: goldenrod;
+}
+
+
+/* using grid layout for search*/
+
+.search-form {
+  display: grid;
+  grid-template-columns: 1fr auto; /* Input stretches, button stays compact */
+  width: 100%; /* Full width on mobile */
+  margin-top: 12px;
+}
+
+
+
+.search-input {
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid white;
+  background-color: white;
+  color: black;
+}
+
+.search-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.75rem;
+  background-color: #1a1a1a;
+  border: 1px solid goldenrod;
+  cursor: pointer;
+
+
+}
+
+.search-button svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  stroke: goldenrod;
+  stroke-width: 2.5;
+  fill: none;
+  stroke-linecap: round;
+}
+
+
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+
+
+
+/* search icon*/
+
+.siteheader button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  background-color: #1a1a1a;
+  border: 1px solid goldenrod;
+  cursor: pointer;
+}
+
+.siteheader button svg {
+  stroke: goldenrod;
+  stroke-width: 2.5;
+  fill: none;
+  stroke-linecap: round;
+}
+
+
 
 
 /* scaling main heading , paragrapgh and button spacing for desktop screen*/
@@ -272,5 +373,16 @@ padding: 12px 24px;
   .main-section a {
     margin: 0 48px 56px 48px;
     padding: 16px 24px;
+  }
+}
+
+
+
+/* search for wider screen*/
+
+@media screen and (min-width: 760px) {
+  .search-form {
+    width: 13 rem;
+    margin-top: 0;
   }
 }
