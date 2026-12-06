@@ -816,3 +816,147 @@ article.service a::after {
     align-self: start;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Base mobile styling for Contact Us */
+.contact-section {
+  padding: 24px 16px;
+}
+
+.contact-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.contact-section h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 20px 0 12px 0;
+}
+
+/* Form labels and full-width inputs */
+.contact-form label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #222;
+}
+
+.contact-form textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+/* Dark button with gold text */
+.contact-form button {
+  background-color: #222;
+  color: #c78c06;
+  border: none;
+  padding: 10px 18px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+
+
+
+
+@media screen and (min-width: 760px) {
+  .contact-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 24px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 24px;
+  }
+
+  .contact-section > h2 {
+    grid-column: 1 / 3;
+    font-size: 2.25rem;
+  }
+
+  .contact-form {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .location {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .hours-table {
+    grid-column: 1 / 3;
+    grid-row: 3;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/*hours of operation*/
+
+/* Hours of operation heading and full-width table */
+.hours-table h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 24px 0 12px 0;
+}
+
+.hours-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Equal 50/50 column widths, 1px dark border, and cell padding */
+.hours-table th,
+.hours-table td {
+  width: 50%;
+  border: 1px solid #222;
+  padding: 14px 12px;
+  text-align: left;
+}
+
+/* Cream/gold header row with centered bold text */
+.hours-table th {
+  background-color: #ffe6ac;
+  font-weight: 700;
+  text-align: center;
+}
+
+
+
+@media screen and (min-width: 760px) {
+  .hours-table {
+    grid-column: 1 / 3;
+    grid-row: 3;
+  }
+}
