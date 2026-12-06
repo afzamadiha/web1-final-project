@@ -703,73 +703,42 @@ article.service a::after {
 
 
 
+/* Base (mobile-first) styling for each team member card */
 
-
-
-/*team*/
-
-
-@media screen and (min-width: 760px) {
-  .team-section {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 36px 24px;
-  }
-
-  .team-section > h2 {
-    font-size: 2.25rem;
-    margin-bottom: 20px;
-  }
-
-  .team-mate {
-    grid-template-columns: repeat(2, 1fr);
-    align-items: center;
-    margin-bottom: 0;
-  }
-
-  /* John Doe: image on left, text on right */
-  .team-mate:first-of-type img {
-    grid-column: 1;
-    grid-row: 1 / 4;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .team-mate:first-of-type h3,
-  .team-mate:first-of-type h4,
-  .team-mate:first-of-type p {
-    grid-column: 2;
-  }
-
-  /* Bob Rite: text on left, image on right */
-  .team-mate:nth-of-type(2) h3,
-  .team-mate:nth-of-type(2) h4,
-  .team-mate:nth-of-type(2) p {
-    grid-column: 1;
-  }
-
-  .team-mate:nth-of-type(2) img {
-    grid-column: 2;
-    grid-row: 1 / 4;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .team-mate h3 {
-    padding: 24px 24px 4px 24px;
-  }
-
-  .team-mate h4 {
-    margin: 0 24px 12px 24px;
-  }
-
-  .team-mate p {
-    padding: 0 24px 24px 24px;
-  }
+.team-section > h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
 }
 
+.team-mate {
+  background-color: #ffe6ac;
+  margin-bottom: 16px;
+}
 
+.team-mate img {
+  width: 100%;
+  display: block; /* Removes the tiny white gap underneath images */
+}
 
+.team-mate h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 16px 16px 4px 16px;
+}
+
+/* Gold bottom border under the job title */
+.team-mate h4 {
+  font-weight: 700;
+  border-bottom: 2px solid #c78c06;
+  padding-bottom: 2px;
+  margin: 0 16px 18px 16px;
+}
+
+.team-mate p {
+  padding: 0 16px 16px 16px;
+  line-height: 1.5;
+}
 
 
 
@@ -797,9 +766,10 @@ article.service a::after {
   }
 
   .team-mate {
+    display:grid;
     grid-template-columns: repeat(2, 1fr);
-    align-items: center;
     margin-bottom: 0;
+    width: 100%;
   }
 
   /* John Doe: image on left, text on right */
@@ -832,13 +802,17 @@ article.service a::after {
 
   .team-mate h3 {
     padding: 24px 24px 4px 24px;
+    align-self: end;
   }
 
   .team-mate h4 {
-    margin: 0 24px 12px 24px;
+    padding-bottom: 2px;
+    margin: 0 24px 18px 24px;
+    align-self: start;
   }
 
   .team-mate p {
     padding: 0 24px 24px 24px;
+    align-self: start;
   }
 }
