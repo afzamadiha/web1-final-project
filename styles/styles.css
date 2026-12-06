@@ -386,3 +386,458 @@ padding: 12px 24px;
     margin-top: 0;
   }
 }
+
+
+
+
+
+
+
+
+/* Mobile About Us section: full-width image stacked above cream text block */
+
+
+.about-section {
+  background-color: #fae3a8;
+  color: #111111;
+}
+
+.about-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 24px 16px 14px 16px;
+}
+
+.about-section p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  padding: 0 16px 14px 16px;
+}
+
+.about-section p:last-of-type {
+  padding-bottom: 24px;
+}
+
+
+
+
+
+
+@media screen and (min-width: 760px) {
+  .about-section {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr; /* Image on left, text column on right */
+    column-gap: 24px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 32px;
+    background-color: #fae3a8;
+  }
+
+  /* Span image across all rows in the left column */
+  .about-section img {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Place heading and paragraphs in the right column */
+  .about-section h2 {
+    grid-column: 2;
+    padding: 0 0 12px 0;
+    font-size: 2.25rem;
+    line-height: 1.15;
+  }
+
+  .about-section p {
+    grid-column: 2;
+    padding: 0 0 12px 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+
+  .about-section p:last-of-type {
+    padding-bottom: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/*services*/
+
+/* Outer Our Services section */
+#services {
+  padding: 28px 16px;
+  background-color: #ffffff;
+}
+
+#services > h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+/* Mobile: stack cards vertically */
+.services-grid,
+#services {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* Individual service card */
+article.service {
+  display: flex;
+  flex-direction: column;
+  background-color: #fae3a8;
+  color: #111111;
+}
+
+article.service img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+article.service h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+  padding: 18px 16px 10px 16px;
+}
+
+article.service p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  padding: 0 16px 18px 16px;
+}
+
+/* Dark button with white triangle */
+article.service a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: auto 16px 18px 16px;
+  padding: 12px 16px;
+  background-color: #1f1f1f;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 2px;
+}
+
+article.service a::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid #ffffff;
+}
+
+
+
+
+
+/*wide services*/
+
+@media screen and (min-width: 760px) {
+  #services {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 24px;
+  }
+
+  /* used AI for section heading spans full width */
+  #services > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 4px;
+    font-size: 2.25rem;
+  }
+
+  /* First 2 cards: 3 columns each (2 across) */
+  #services > article.service:nth-of-type(-n + 2) {
+    grid-column: span 3;
+  }
+
+  /* Remaining 3 cards: 2 columns each (3 across) */
+  #services > article.service:nth-of-type(n + 3) {
+    grid-column: span 2;
+  }
+}
+
+
+
+
+
+
+
+
+/*vison*/
+
+
+
+.vision-section {
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  background-color: #141923;
+  min-height: 240px;
+}
+
+.vision-section > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+  z-index: 0;
+}
+
+.vision-section > *:not(img) {
+  position: relative;
+  z-index: 1;
+}
+
+.vision-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 24px 16px 10px 16px;
+}
+
+.vision-section p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  padding: 0 16px 18px 16px;
+}
+
+.vision-section a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 16px 24px 16px;
+  padding: 14px 20px;
+  background-color: rgba(16, 24, 38, 0.85);
+  border: 1px solid #c79a2b;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.vision-section a::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 10px solid #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 760px) {
+  .vision-section {
+    min-height: 220px;
+    padding: 12px 24px;
+  }
+
+  .vision-section h2 {
+    font-size: 2.25rem;
+    padding: 20px 16px 8px 16px;
+  }
+
+  .vision-section p {
+    max-width: 820px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding: 0 16px 16px 16px;
+  }
+
+  .vision-section a {
+    margin: 0 16px 20px 16px;
+    padding: 14px 22px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*team*/
+
+
+@media screen and (min-width: 760px) {
+  .team-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 24px;
+  }
+
+  .team-section > h2 {
+    font-size: 2.25rem;
+    margin-bottom: 20px;
+  }
+
+  .team-mate {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  /* John Doe: image on left, text on right */
+  .team-mate:first-of-type img {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .team-mate:first-of-type h3,
+  .team-mate:first-of-type h4,
+  .team-mate:first-of-type p {
+    grid-column: 2;
+  }
+
+  /* Bob Rite: text on left, image on right */
+  .team-mate:nth-of-type(2) h3,
+  .team-mate:nth-of-type(2) h4,
+  .team-mate:nth-of-type(2) p {
+    grid-column: 1;
+  }
+
+  .team-mate:nth-of-type(2) img {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .team-mate h3 {
+    padding: 24px 24px 4px 24px;
+  }
+
+  .team-mate h4 {
+    margin: 0 24px 12px 24px;
+  }
+
+  .team-mate p {
+    padding: 0 24px 24px 24px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*team for wide screen*/
+
+@media screen and (min-width: 760px) {
+  .team-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 24px;
+  }
+
+  .team-section > h2 {
+    font-size: 2.25rem;
+    margin-bottom: 20px;
+  }
+
+  .team-mate {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  /* John Doe: image on left, text on right */
+  .team-mate:first-of-type img {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .team-mate:first-of-type h3,
+  .team-mate:first-of-type h4,
+  .team-mate:first-of-type p {
+    grid-column: 2;
+  }
+
+  /* Bob Rite: text on left, image on right */
+  .team-mate:nth-of-type(2) h3,
+  .team-mate:nth-of-type(2) h4,
+  .team-mate:nth-of-type(2) p {
+    grid-column: 1;
+  }
+
+  .team-mate:nth-of-type(2) img {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .team-mate h3 {
+    padding: 24px 24px 4px 24px;
+  }
+
+  .team-mate h4 {
+    margin: 0 24px 12px 24px;
+  }
+
+  .team-mate p {
+    padding: 0 24px 24px 24px;
+  }
+}
