@@ -57,6 +57,9 @@ table {
 
 
 
+/*********************************************************************
+                      HOUSEKEPEING                                   
+*********************************************************************/
 /* setting font and colors for mobile and desktop*/
 
 body {
@@ -75,6 +78,12 @@ img {
 	display: block;
 }
 
+
+
+/*********************************************************************
+                   LOGO AND NAVIGATION                                   
+*********************************************************************/
+
 /* i am resizing logo because image was way too big*/
 
 .logo img {
@@ -89,7 +98,7 @@ img {
 
 .logo {
 	display: block;
-	background-color: #c79a2b;
+	background-color: #c78c06;
 	padding: 8px 16px;
 	width: 100%;
 	box-sizing: border-box;
@@ -97,7 +106,7 @@ img {
 
 
 
-/*putting the dark background on the shared header container*/
+/*putting the dark background on the shared header container with padding so that it doesnt get tight on edges */
 
 .siteheader {
 	background-color: black;
@@ -105,7 +114,7 @@ img {
 }
 
 
-/*navigation links for mobile centralized and stacked one above the other*/
+/*navigation links for mobile centralized and stacked one above the other, clean spacing and nobullets*/
 
 .navlist {
 	display:flex;
@@ -125,6 +134,9 @@ img {
 
 @media screen and (min-width: 760px) {
 
+/*i have switched .siteheader to a flex row at 760px so items align cleanly with spacing and padding*/
+
+
 .siteheader {
 display: flex;
 align-items: center;
@@ -133,7 +145,7 @@ gap: 32px;
 padding: 12px 24px;
 }
 
-/*to put black boundry from golden rod to black*/
+/*i gave the logo container a black background with padding so it stands out cleanly, and used width: fit-content so the box hugs the logo rather than stretching full width*/
 
 .logo {
 	background-color: black;
@@ -141,7 +153,9 @@ padding: 12px 24px;
 	width: fit-content;
 	
 }
-	
+
+
+/*resetting default list padding and centering the items in a row so the navigation sits balanced in the space available without awkward left edge crowding*/ 
 
 .navlist {
 	flex-direction: row;
@@ -150,7 +164,7 @@ padding: 12px 24px;
 }
 }
 
-/* adding ,mustard or golden rod color for navigation links*/
+/* styled the nav links in #c78c06 without underlines, used inline-block with 10px/14px padding for clean spacing and added white space: nowrap so two-word labels stay on a single line */
 
 .navlist a {
 	color: #c78c06;
@@ -161,7 +175,12 @@ padding: 12px 24px;
 
 }
 
-/* making home link to be colored black with mustard box around*/
+/* i targeted the first nav link (.navlist li:first-child a) so the starting item stands out with the
+ #c78c06 fill,
+ dark text for contrast, 
+ a light 300 font weight,
+and a subtle 3px corner radius like the mockup. */
+
 
 .navlist li:first-child a {
 	background-color:#c78c06;
@@ -170,7 +189,15 @@ padding: 12px 24px;
 	border-radius: 3px;
 }
 
-/* setting container for main banner */
+
+
+
+
+/********************************************************************
+                      MAIN BANNER                                   
+********************************************************************/
+/* i am keeping the banner content contained cleanly and setting up positioning for elements inside the main banner*/
+
 .main-section {
   position: relative;
   overflow: hidden;
@@ -178,7 +205,7 @@ padding: 12px 24px;
   background-color: black;
 }
 
-/* setting background photo inside the main section */
+/* took help from AI for setting background photo inside the main section*/
 .main-section > img {
   position: absolute;
   inset: 0;
@@ -196,7 +223,8 @@ padding: 12px 24px;
   z-index: 1;
 }
 
-/* setting h1 three star media */
+/* setting h1 three star media by styling it with line-height and padding for mobile spacing. */ 
+ 
 
 .main-section h1 {
   font-size: 2rem;
@@ -204,6 +232,9 @@ padding: 12px 24px;
   line-height: 1.15;
   padding: 24px 16px 12px 16px;
 }
+
+
+
 
 
 /*paragraph lorem ipsim setting*/
@@ -230,7 +261,7 @@ padding: 12px 24px;
 }
 
 
-/*black triangle inside button for mobile screen*/
+/*button for mobile screen*/
 
 .main-section a {
   display: inline-flex;
@@ -245,7 +276,7 @@ padding: 12px 24px;
   border-radius: 2px;
 }
 
-/* used AI here */
+/*took help from AI to draw a small black play-triangle after the link text*/
 
 .main-section a::after {
   content: "";
@@ -266,12 +297,14 @@ padding: 12px 24px;
   margin-top: 12px;
 }
 
+/*setting the label color to mustard yellow*/
+
 .siteheader label {
   color: #c78c06;
 }
 
 
-/* using grid layout for search*/
+/*styling the search form*/
 
 .search-form {
   display: flex;
@@ -281,6 +314,7 @@ padding: 12px 24px;
 }
 
 
+/*styling the search form with flexbox*/
 
 .search-input {
   
@@ -292,6 +326,9 @@ padding: 12px 24px;
   color: black;
 }
 
+
+/*styling the send button*/
+
 .search-button {
   display: inline-flex;
   align-items: center;
@@ -300,9 +337,10 @@ padding: 12px 24px;
   background-color: #1a1a1a;
   border: 1px solid #c78c06;
   cursor: pointer;
-
-
 }
+
+
+/*used AI here for maginifying glass inside search button*/
 
 .search-button svg {
   width: 1.125rem;
@@ -314,6 +352,9 @@ padding: 12px 24px;
 }
 
 
+/*took help from AI how to hide text visually on screen while keeping it readable for screen readers accessibility, 
+
+learning curve for sure :-)*/
 
 .visually-hidden {
   position: absolute;
@@ -328,30 +369,7 @@ padding: 12px 24px;
 
 
 
-
-/* search icon*/
-
-.siteheader button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 6px 10px;
-  background-color: #1a1a1a;
-  border: 1px solid #c78c06;
-  cursor: pointer;
-}
-
-.siteheader button svg {
-  stroke: #c78c06;
-  stroke-width: 2.5;
-  fill: none;
-  stroke-linecap: round;
-}
-
-
-
-
-/* scaling main heading , paragrapgh and button spacing for desktop screen*/
+/*scaling main heading,paragrapgh and button spacing for desktop screen*/
 
 @media screen and (min-width: 760px) {
   .main-section h1 {
@@ -377,8 +395,10 @@ padding: 12px 24px;
 
 @media screen and (min-width: 760px) {
   .main-section a {
-    margin: 0 48px 56px 48px;
-    padding: 16px 24px;
+    position: relative;
+    display: inline-block;
+    margin: 0 48px 56px;
+    padding: 16px 24px 16px 24px;
   }
 }
 
@@ -388,20 +408,19 @@ padding: 12px 24px;
 
 @media screen and (min-width: 760px) {
   .search-form {
-    width: 13 rem;
+    width: 13rem;
     margin-top: 0;
   }
 }
 
 
 
+/********************************************************************
+                      ABOUT US                                  
+********************************************************************/
 
 
-
-
-
-/* Mobile About Us section: full-width image stacked above cream text block */
-
+/*about us section fullwidth image stacked above cream text block for mobile */
 
 .about-section {
   background-color: #fae3a8;
@@ -439,7 +458,7 @@ padding: 12px 24px;
 @media screen and (min-width: 760px) {
   .about-section {
     display: grid;
-    grid-template-columns: 1fr 1.15fr; /* Image on left, text column on right */
+    grid-template-columns: 1fr 1.15fr; /*image on left.....text column on right*/
     column-gap: 24px;
     align-items: start;
     max-width: 1200px;
@@ -448,7 +467,7 @@ padding: 12px 24px;
     background-color: #fae3a8;
   }
 
-  /* Span image across all rows in the left column */
+  /*span image across all rows in the left column*/
   .about-section img {
     grid-column: 1;
     grid-row: 1 / 4;
@@ -457,7 +476,7 @@ padding: 12px 24px;
     display: block;
   }
 
-  /* Place heading and paragraphs in the right column */
+  /*places heading and paragraphs in the right column*/
   .about-section h2 {
     grid-column: 2;
     padding: 0 0 12px 0;
@@ -480,12 +499,12 @@ padding: 12px 24px;
 
 
 
-/* putting a gap between image and about us section for mobile-first base */
+/*putting a gap between image and about us section for mobile*/
 .about-section {
   margin-top: 24px;
 }
 
-/* Desktop override (if you want slightly more space on wide screens) */
+/*desktop override*/
 @media screen and (min-width: 760px) {
   .about-section {
     margin-top: 36px;
@@ -496,9 +515,13 @@ padding: 12px 24px;
 
 
 
-/*services*/
 
-/* Outer Our Services section */
+/********************************************************************
+                      SERVICES                                  
+********************************************************************/
+
+/*outer our services section*/
+
 #services {
   padding: 28px 16px;
   background-color: #ffffff;
@@ -511,7 +534,8 @@ padding: 12px 24px;
   margin-bottom: 18px;
 }
 
-/* Mobile: stack cards vertically */
+/*stack cards vertically formobile*/
+
 .services-grid,
 #services {
   display: grid;
@@ -519,7 +543,8 @@ padding: 12px 24px;
   gap: 20px;
 }
 
-/* Individual service card */
+/*for individual service card*/
+
 article.service {
   display: flex;
   flex-direction: column;
@@ -546,7 +571,8 @@ article.service p {
   padding: 0 16px 18px 16px;
 }
 
-/* Dark button with white triangle */
+/*used AI for stylizing dark button with white triangle*/
+
 article.service a {
   display: inline-flex;
   align-items: center;
@@ -574,7 +600,7 @@ article.service a::after {
 
 
 
-/*wide services*/
+/*services for wider desktop screens*/
 
 @media screen and (min-width: 760px) {
   #services {
@@ -585,19 +611,22 @@ article.service a::after {
     padding: 36px 24px;
   }
 
-  /* used AI for section heading spans full width */
+  /*used AI for section heading spans full width*/
+
   #services > h2 {
     grid-column: 1 / -1;
     margin-bottom: 4px;
     font-size: 2.25rem;
   }
 
-  /* First 2 cards: 3 columns each (2 across) */
+  /*first 2 cards-3 columns each (2 across)*/ 
+
   #services > article.service:nth-of-type(-n + 2) {
     grid-column: span 3;
   }
 
-  /* Remaining 3 cards: 2 columns each (3 across) */
+  /*remaining 3 cards- 2 columns each (3 across)*/
+
   #services > article.service:nth-of-type(n + 3) {
     grid-column: span 2;
   }
@@ -610,9 +639,13 @@ article.service a::after {
 
 
 
-/*vison*/
+
+/********************************************************************
+                      VISION                                   
+********************************************************************/
 
 
+/*outer vison section containing background image and text*/
 
 .vision-section {
   position: relative;
@@ -621,6 +654,8 @@ article.service a::after {
   background-color: #141923;
   min-height: 240px;
 }
+
+/*used AI to make the background fully bleed image inside the vision section*/
 
 .vision-section > img {
   position: absolute;
@@ -632,10 +667,14 @@ article.service a::after {
   z-index: 0;
 }
 
+/* heading,paragrapgh, link and not the image are above the background*/
+
 .vision-section > *:not(img) {
   position: relative;
   z-index: 1;
 }
+
+/*stylizing the heading of vision section*/
 
 .vision-section h2 {
   font-size: 2rem;
@@ -644,11 +683,15 @@ article.service a::after {
   padding: 24px 16px 10px 16px;
 }
 
+/*the description paragrapgh for vision section*/
+
 .vision-section p {
   font-size: 0.92rem;
   line-height: 1.45;
   padding: 0 16px 18px 16px;
 }
+
+/*CTA (CALL TO ACTION) styled link like a dark button with a golden border*/
 
 .vision-section a {
   display: inline-flex;
@@ -663,6 +706,8 @@ article.service a::after {
   font-weight: 500;
   text-decoration: none;
 }
+
+/*used AI for a small white triangle after the text*/
 
 .vision-section a::after {
   content: "";
@@ -680,9 +725,7 @@ article.service a::after {
 
 
 
-
-
-
+/*styling for wider desktp screen*/
 
 @media screen and (min-width: 760px) {
   .vision-section {
@@ -716,10 +759,16 @@ article.service a::after {
 
 
 
+/********************************************************************
+                      OUR TEAM                                   
+********************************************************************/
 
 
 
-/* Base (mobile-first) styling for each team member card */
+
+/*styling for each team member card on mobile*/
+
+/*for main heading for the team section*/
 
 .team-section > h2 {
   font-size: 2rem;
@@ -727,15 +776,21 @@ article.service a::after {
   margin-bottom: 16px;
 }
 
+/*card box for a team member*/
+
 .team-mate {
   background-color: #ffe6ac;
   margin-bottom: 16px;
 }
 
+/*photo of team member*/
+
 .team-mate img {
   width: 100%;
-  display: block; /* Removes the tiny white gap underneath images */
+  display: block;
 }
+
+/*name of the team member*/
 
 .team-mate h3 {
   font-size: 1.5rem;
@@ -743,13 +798,16 @@ article.service a::after {
   padding: 16px 16px 4px 16px;
 }
 
-/* Gold bottom border under the job title */
+/*golden bottom border under the job label*/
+
 .team-mate h4 {
   font-weight: 700;
   border-bottom: 2px solid #c78c06;
   padding-bottom: 2px;
   margin: 0 16px 18px 16px;
 }
+
+/*team member description*/
 
 .team-mate p {
   padding: 0 16px 16px 16px;
@@ -763,11 +821,9 @@ article.service a::after {
 
 
 
-
-
-
-
 /*team for wide screen*/
+
+/*grid layout for desktop wide screen*/
 
 @media screen and (min-width: 760px) {
   .team-section {
@@ -796,18 +852,23 @@ article.service a::after {
     object-fit: cover;
   }
 
+  /*john doe image would be on left and text will be on right*/
+
   .team-mate:first-of-type h3,
   .team-mate:first-of-type h4,
   .team-mate:first-of-type p {
     grid-column: 2;
   }
 
-  /* Bob Rite: text on left, image on right */
+  /*the text of bob rite would be on left and  image on the right*/
+
   .team-mate:nth-of-type(2) h3,
   .team-mate:nth-of-type(2) h4,
   .team-mate:nth-of-type(2) p {
     grid-column: 1;
   }
+
+  /*bob rite photo will be on the right side*/
 
   .team-mate:nth-of-type(2) img {
     grid-column: 2;
@@ -816,16 +877,22 @@ article.service a::after {
     object-fit: cover;
   }
 
+  /*job label is adjusted by aligning it to the top of grid*/
+
   .team-mate h3 {
     padding: 24px 24px 4px 24px;
     align-self: end;
   }
+
+  /*the job label is adjusted by aligning and spaced  to the top of the grid*/
 
   .team-mate h4 {
     padding-bottom: 2px;
     margin: 0 24px 18px 24px;
     align-self: start;
   }
+
+/*the description is adjusted by aligning and spaced  to the top of the grid*/
 
   .team-mate p {
     padding: 0 24px 24px 24px;
@@ -842,15 +909,21 @@ article.service a::after {
 
 
 
+/********************************************************************
+                      CONTACT US                                   
+********************************************************************/
 
 
 
 
 
-/* Base mobile styling for Contact Us */
+/*stylizing the outer contact section*/
+
 .contact-section {
   padding: 24px 16px;
 }
+
+/*main heading inside the contact section*/
 
 .contact-section h2 {
   font-size: 2rem;
@@ -858,17 +931,22 @@ article.service a::after {
   margin-bottom: 16px;
 }
 
+/*subheading stylization*/
+
 .contact-section h3 {
   font-size: 1.5rem;
   font-weight: 700;
   margin: 20px 0 12px 0;
 }
 
-/* Form labels and full-width inputs */
+/*inputs for form labels and full width*/
+
 .contact-form label {
   display: block;
   margin-bottom: 4px;
 }
+
+/*styling for inputs of text and message box*/
 
 .contact-form input,
 .contact-form textarea {
@@ -879,12 +957,13 @@ article.service a::after {
   border: 1px solid #222;
 }
 
+/*settings a big area for textbox*/
 .contact-form textarea {
   height: 150px;
   resize: vertical;
 }
 
-/* Dark button with gold text */
+/*dark button with gold text*/
 .contact-form button {
   background-color: #222;
   color: #c78c06;
@@ -896,7 +975,7 @@ article.service a::after {
 
 
 
-
+/*settings for wider screen*/
 
 @media screen and (min-width: 760px) {
   .contact-section {
@@ -908,20 +987,28 @@ article.service a::after {
     column-gap: 24px;
   }
 
+  /*contact us heading spanning across both columns*/
+
   .contact-section > h2 {
     grid-column: 1 / 3;
     font-size: 2.25rem;
   }
+
+  /*the contact form is placed on the left side of row 2*/
 
   .contact-form {
     grid-column: 1;
     grid-row: 2;
   }
 
+  /*places the map of the location on the right side of row 2*/
+
   .location {
     grid-column: 2;
     grid-row: 2;
   }
+
+  /*the hours table is across both coumns in row 3*/
 
   .hours-table {
     grid-column: 1 / 3;
@@ -940,27 +1027,29 @@ article.service a::after {
 
 
 
+/********************************************************************
+                    HOURS OF OPERATION                                   
+********************************************************************/
 
 
 
 
+/*hours of operation heading and full width table*/
 
-
-/*hours of operation*/
-
-/* Hours of operation heading and full-width table */
 .hours-table h3 {
   font-size: 1.5rem;
   font-weight: 700;
   margin: 24px 0 12px 0;
 }
 
+/*border of table*/
+
 .hours-table table {
   width: 100%;
   border-collapse: collapse;
 }
 
-/* Equal 50/50 column widths, 1px dark border, and cell padding */
+/* columnns with equal widthsof dark border and cell padding*/
 .hours-table th,
 .hours-table td {
   width: 50%;
@@ -969,7 +1058,7 @@ article.service a::after {
   text-align: left;
 }
 
-/* Cream/gold header row with centered bold text */
+/*golden cream header row with centered bold text*/
 .hours-table th {
   background-color: #ffe6ac;
   font-weight: 700;
@@ -990,23 +1079,28 @@ article.service a::after {
 
 
 
+/********************************************************************
+                              FOOTER                                   
+********************************************************************/
 
 
 
+/*dark background of full width*/
 
-
-/* Full-bleed dark background across the entire viewport width */
 footer {
   background-color: #222;
   color: #c78c06;
   padding: 20px 16px;
 }
 
-/* Constrains the footer text to match the 1200px content width */
+/*keeping footer centered at 1200px*/
+
 .footer {
   max-width: 1200px;
   margin: 0 auto;
 }
+
+/*footer text lines and spacing*/
 
 .footer p {
   margin: 0 0 8px 0;
@@ -1014,9 +1108,13 @@ footer {
   line-height: 1.4;
 }
 
+/*removinng extra margin on the last para*/
+
 .footer p:last-child {
   margin-bottom: 0;
 }
+
+/*links of footer underlined with gold*/
 
 .footer a {
   color: #c78c06;
@@ -1024,7 +1122,7 @@ footer {
 }
 
 
-
+/*wide screens*/
 
 @media screen and (min-width: 760px) {
   footer {
